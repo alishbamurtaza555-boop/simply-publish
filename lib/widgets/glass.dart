@@ -50,30 +50,30 @@ class _AuroraPainter extends CustomPainter {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: dark
-              ? const [Color(0xFF08111E), Color(0xFF0E1D30), Color(0xFF0A1626)]
-              : const [Color(0xFFF3F7FB), Color(0xFFDCE8F1), Color(0xFFEAF1F7)],
+              ? const [Color(0xFF0B0818), Color(0xFF150F2E), Color(0xFF0E0A22)]
+              : const [Color(0xFFFAF9FD), Color(0xFFF7F5FC), Color(0xFFFAF9FD)],
         ).createShader(rect),
     );
     final w = size.width;
     final h = size.height;
     if (dark) {
       _orb(canvas, Offset(w * 0.95, h * 0.02), w * 0.85,
-          const Color(0xFF476C8A).withValues(alpha: 0.50));
+          const Color(0xFF7C3AED).withValues(alpha: 0.50));
       _orb(canvas, Offset(-w * 0.1, h * 0.38), w * 0.75,
-          const Color(0xFF2F5573).withValues(alpha: 0.55));
+          const Color(0xFF5B21B6).withValues(alpha: 0.55));
       _orb(canvas, Offset(w * 1.0, h * 0.72), w * 0.8,
-          const Color(0xFF1E3A51).withValues(alpha: 0.80));
+          const Color(0xFF3B1F7A).withValues(alpha: 0.80));
       _orb(canvas, Offset(w * 0.1, h * 1.0), w * 0.7,
-          const Color(0xFF6E94B2).withValues(alpha: 0.28));
+          const Color(0xFF9F7AEA).withValues(alpha: 0.28));
     } else {
       _orb(canvas, Offset(w * 0.95, h * 0.02), w * 0.85,
-          const Color(0xFF8BADC5).withValues(alpha: 0.45));
+          const Color(0xFF6D28D9).withValues(alpha: 0.08));
       _orb(canvas, Offset(-w * 0.1, h * 0.38), w * 0.75,
-          const Color(0xFFB8C7D9).withValues(alpha: 0.32));
+          const Color(0xFFC4B5FD).withValues(alpha: 0.06));
       _orb(canvas, Offset(w * 1.0, h * 0.72), w * 0.8,
-          const Color(0xFF8BADC5).withValues(alpha: 0.38));
+          const Color(0xFF6D28D9).withValues(alpha: 0.05));
       _orb(canvas, Offset(w * 0.1, h * 1.0), w * 0.7,
-          const Color(0xFFA9C5DA).withValues(alpha: 0.40));
+          const Color(0xFFC4B5FD).withValues(alpha: 0.07));
     }
   }
 
@@ -155,7 +155,7 @@ class GlassBox extends StatelessWidget {
                 BoxShadow(
                   color: (selected
                           ? AppColors.primary
-                          : (dark ? Colors.black : const Color(0xFF1E3A51)))
+                          : (dark ? Colors.black : const Color(0xFF5B21B6)))
                       .withValues(
                           alpha: selected
                               ? (dark ? 0.35 : 0.22)
@@ -273,7 +273,7 @@ class GlowBar extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(height),
             gradient: const LinearGradient(
-              colors: [Color(0xFF8BADC5), Color(0xFF476C8A)],
+              colors: [Color(0xFF8B5CF6), Color(0xFF6D28D9)],
             ),
             boxShadow: [
               BoxShadow(
@@ -295,13 +295,13 @@ BoxDecoration raisedPurple(double radius, {bool pressed = false}) {
     gradient: const LinearGradient(
       begin: Alignment.topCenter,
       end: Alignment.bottomCenter,
-      colors: [Color(0xFF7399B6), Color(0xFF476C8A), Color(0xFF2A4D69)],
+      colors: [Color(0xFF8B5CF6), Color(0xFF6D28D9), Color(0xFF5B21B6)],
       stops: [0, 0.55, 1],
     ),
     border: Border.all(color: Colors.white.withValues(alpha: 0.35), width: 1),
     boxShadow: [
       BoxShadow(
-        color: const Color(0xFF1E3A51),
+        color: const Color(0xFF4C1D95),
         offset: Offset(0, pressed ? 1 : 4),
         blurRadius: 0,
       ),

@@ -97,7 +97,7 @@ class ViewsAreaChart extends StatelessWidget {
                     curveSmoothness: 0.25,
                     preventCurveOverShooting: true,
                     gradient: const LinearGradient(
-                      colors: [Color(0xFF8BADC5), Color(0xFF2F5573)],
+                      colors: [Color(0xFFA78BFA), Color(0xFF6D28D9)],
                     ),
                     barWidth: 3.2,
                     shadow: Shadow(

@@ -201,7 +201,7 @@ class UserAvatar extends StatelessWidget {
         gradient: const LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [Color(0xFF8BADC5), Color(0xFF476C8A)],
+          colors: [Color(0xFF8B5CF6), Color(0xFF6D28D9)],
         ),
         border: Border.all(color: Colors.white, width: 2),
         boxShadow: [

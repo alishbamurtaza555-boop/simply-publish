@@ -119,7 +119,7 @@ class PlatformPills extends StatelessWidget {
                         ? const LinearGradient(
                             begin: Alignment.topCenter,
                             end: Alignment.bottomCenter,
-                            colors: [Color(0xFF7399B6), Color(0xFF2F5573)],
+                            colors: [Color(0xFF9B6BFF), Color(0xFF6D28D9)],
                           )
                         : null,
                     color: p == selected
@@ -183,7 +183,7 @@ class FilterChipPill extends StatelessWidget {
               ? const LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [Color(0xFF7399B6), Color(0xFF2F5573)],
+                  colors: [Color(0xFF9B6BFF), Color(0xFF6D28D9)],
                 )
               : null,
           color: selected ? null : AppColors.glass(0.7),

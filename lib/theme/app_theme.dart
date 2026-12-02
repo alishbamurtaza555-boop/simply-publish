@@ -7,27 +7,27 @@ class AppColors {
 
   static bool get _d => AppTheme.dark.value;
 
-  // Brand / accent (a touch lighter in dark mode for contrast on navy).
+  // Brand / accent, matched to the supplied Simply Publish UI reference.
   static Color get primary =>
-      _d ? const Color(0xFF6E94B2) : const Color(0xFF476C8A);
+      _d ? const Color(0xFFA78BFA) : const Color(0xFF6D28D9);
   static Color get primaryDark =>
-      _d ? const Color(0xFF8BADC5) : const Color(0xFF2F5573);
+      _d ? const Color(0xFFC4B5FD) : const Color(0xFF5B21B6);
   static Color get lavender =>
-      _d ? const Color(0xFF16293D) : const Color(0xFFE8F0F6);
+      _d ? const Color(0xFF211A3F) : const Color(0xFFF5F3FF);
   static Color get lavenderDeep =>
-      _d ? const Color(0xFF223F5A) : const Color(0xFFC9DBE9);
+      _d ? const Color(0xFF30265A) : const Color(0xFFEDE9FE);
 
   // Surfaces
   static Color get bg =>
-      _d ? const Color(0xFF0A1322) : const Color(0xFFE9F0F6);
-  static Color get canvas => _d ? const Color(0xFF0F1C2E) : Colors.white;
+      _d ? const Color(0xFF0F0B1E) : const Color(0xFFFAF9FD);
+  static Color get canvas => _d ? const Color(0xFF171128) : Colors.white;
   static Color get card =>
-      _d ? const Color(0xFF162A3F) : const Color(0xFFF1F6FA);
+      _d ? const Color(0xFF1E1736) : Colors.white;
   static Color get border =>
-      _d ? const Color(0xFF2B4863) : const Color(0xFFD3DFEA);
-  static Color get glassBase => _d ? const Color(0xFF1E3A51) : Colors.white;
+      _d ? const Color(0xFF362C5C) : const Color(0xFFE2E8F0);
+  static Color get glassBase => _d ? const Color(0xFF2A2050) : Colors.white;
 
-  /// Glass fill colour at a given alpha (white in light, navy in dark).
+  /// Glass fill colour at a given alpha (white in light, purple in dark).
   static Color glass(double a) => glassBase.withValues(alpha: a);
 
   /// Bright rim light: white in light mode, faint white in dark.
@@ -36,9 +36,9 @@ class AppColors {
 
   // Text
   static Color get textPrimary =>
-      _d ? const Color(0xFFEAF1F7) : const Color(0xFF0A1322);
+      _d ? const Color(0xFFF4F0FF) : const Color(0xFF17152B);
   static Color get textSecondary =>
-      _d ? const Color(0xFF94AEC4) : const Color(0xFF5B6F85);
+      _d ? const Color(0xFFB4A8D8) : const Color(0xFF64748B);
 
   // Status
   static const Color success = Color(0xFF16A34A);
@@ -53,12 +53,12 @@ class AppColors {
   static Color get warningBg =>
       _d ? const Color(0xFF2E2410) : const Color(0xFFFFFBEB);
 
-  static const Color ink = Color(0xFF0A1322); // dark overlay labels
+  static const Color ink = Color(0xFF1B1530); // dark overlay labels
 
   /// Heading / big-number gradient.
   static List<Color> get headGradient => _d
-      ? const [Color(0xFFFFFFFF), Color(0xFF8BADC5)]
-      : const [Color(0xFF0A1322), Color(0xFF1E3A51)];
+      ? const [Color(0xFFFFFFFF), Color(0xFFC4B5FD)]
+      : const [Color(0xFF1B1530), Color(0xFF5B21B6)];
 }
 
 class AppRadius {
@@ -116,8 +116,8 @@ class AppText {
 class AppTheme {
   AppTheme._();
 
-  /// true = dark mode. Starts dark.
-  static final ValueNotifier<bool> dark = ValueNotifier<bool>(true);
+  /// true = dark mode. Starts in the light appearance shown in the reference.
+  static final ValueNotifier<bool> dark = ValueNotifier<bool>(false);
 
   /// Flip the theme and repaint every widget (colours are read live).
   static void toggle() {
@@ -178,12 +178,12 @@ class AppTheme {
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
-        fillColor: Colors.white.withValues(alpha: 0.82),
+        fillColor: AppColors.canvas,
         contentPadding:
             const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
         hintStyle: AppText.subtitle.copyWith(fontSize: 14),
-        border: border(const Color(0xFFC1D3E2)),
-        enabledBorder: border(const Color(0xFFC1D3E2)),
+        border: border(AppColors.border),
+        enabledBorder: border(AppColors.border),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.field),
           borderSide: BorderSide(color: AppColors.primary, width: 1.6),

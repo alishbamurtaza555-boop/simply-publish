@@ -35,15 +35,15 @@ class ThumbPlaceholder extends StatelessWidget {
   List<Color> get _colors {
     switch (variant) {
       case ThumbVariant.host:
-        return const [Color(0xFFA9C5DA), Color(0xFF476C8A)];
+        return const [Color(0xFFC4B5FD), Color(0xFF6D28D9)];
       case ThumbVariant.camera:
-        return const [Color(0xFFBCD2E3), Color(0xFF5A82A2)];
+        return const [Color(0xFFDDD6FE), Color(0xFF8B5CF6)];
       case ThumbVariant.unboxing:
-        return const [Color(0xFFB5CDDF), Color(0xFF8BADC5)];
+        return const [Color(0xFFE9D5FF), Color(0xFFA78BFA)];
       case ThumbVariant.gaming:
-        return const [Color(0xFF8BADC5), Color(0xFF1E3A51)];
+        return const [Color(0xFFA78BFA), Color(0xFF4C1D95)];
       case ThumbVariant.desk:
-        return const [Color(0xFFC9DBE9), Color(0xFF6E94B2)];
+        return const [Color(0xFFEDE9FE), Color(0xFF9F7AEA)];
     }
   }
 
@@ -178,7 +178,7 @@ class ThumbPlaceholder extends StatelessWidget {
         borderRadius: BorderRadius.circular(radius),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF1E3A51).withValues(alpha: 0.22),
+            color: const Color(0xFF4C1D95).withValues(alpha: 0.22),
             blurRadius: 20,
             offset: const Offset(0, 10),
           ),

@@ -264,7 +264,7 @@ class CheckCircle extends StatelessWidget {
             ? const LinearGradient(
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
-                colors: [Color(0xFF8BADC5), Color(0xFF476C8A)],
+                colors: [Color(0xFF8B5CF6), Color(0xFF6D28D9)],
               )
             : null,
         color: checked ? null : AppColors.glass(0.6),
